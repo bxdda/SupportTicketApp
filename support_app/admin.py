@@ -29,5 +29,13 @@ class TicketAdmin(admin.ModelAdmin):                                            
         'created_at',
     )
 
+    
+   
+    @admin.action(description="Mark selected tickets as Resolved")                      # Got some help from GPT for this decorator, gives a label for the drop down
+    def mark_resolved(self, request, queryset):
+        queryset.update(status='RESOLVED')
+    
+    actions = ['mark_resolved']
+
 admin.site.register(Ticket, TicketAdmin)                                                # This registers the Ticket model in django, with the TicketAdmin class
 

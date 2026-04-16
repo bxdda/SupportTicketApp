@@ -157,3 +157,4 @@ At least 8 sample tickets have been created through the Django admin interface t
 * Priority is implemented using `IntegerChoices` to ensure correct ordering (High → Low).
 * The `assigned_to` field uses Django’s built-in `User` model.
 * Timestamps are automatically managed using `auto_now_add` and `auto_now`.
+* Bulk Resolved is implemented using Admin actions
