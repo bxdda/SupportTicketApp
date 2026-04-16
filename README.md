@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="admin.jpg" alt="Django Admin View" height="400" width="800"/> 
+</p>
+
 # Support Ticket App 
 
 ## Overview
