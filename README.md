@@ -88,10 +88,19 @@ pip install -r requirements.txt
 
 Make sure PostgreSQL is installed and running.
 
+Run psql:
+```bash
+psql -U postgres
+```
+
 Create a database:
 
 ```sql
 CREATE DATABASE ticket_db;
+```
+Quit psql:
+```sql
+\q
 ```
 
 ---
